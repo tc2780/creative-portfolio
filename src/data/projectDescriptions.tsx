@@ -42,5 +42,9 @@ export const PORTFOLIO_TEXT = {
     animatedSeaStudy: {
         title: "Animated Sea Study",
         description: "Developed while following Bruno Simon's Three.js Journey course, this project was a study into vertex and fragment shaders in glsl. The waves were created by mathematically adjusting vertices based on position and time, with the fragment shader providing colour based on vertex elevation."
+    },
+    romanTemple: {
+        title: "Houdini Procedural Roman Tem4ple",
+        description: "Built as a study of procedural generation in Houdini, this project allows users to generate unique variations of a Roman Temple model. Users can adjust parameters such as base dimensions, pillar size, pillar counts and stairwell depth."
     }
 }

@@ -10,6 +10,7 @@ import meshGenerator from './assets/meshGenerator.png'
 import villageGenerator from './assets/villageGenerator.png'
 import walkCycleAnimation from './assets/walkCycleAnimation.png'
 import animatedSeaStudy from './assets/animatedSeaStudy.png'
+import romanTemple from './assets/romanTemple.png'
 
 import './App.css'
 import { Particles } from './components/ui/particles'
@@ -103,6 +104,19 @@ function App() {
           link: "https://animated-sea.vercel.app/"
         }]}
         tags={["ThreeJS", "JS"]}
+      />
+
+      <div className="p-[5vh]"></div>
+
+      {/* Houdini procedural temple --------*/}
+      <ProjectCard 
+        title={PORTFOLIO_TEXT.romanTemple.title}
+        description={PORTFOLIO_TEXT.romanTemple.description} 
+        coverType='vid'
+        coverVidSrc='https://www.youtube.com/embed/TEKWRnyRWGU?si=ZgYmyudNa1JLaPDU'
+        thumbnailSrc={romanTemple}
+        thumbnailAlt='Houdini Roman Temple'
+        tags={["Houdini"]}
       />
 
       <div className="p-[5vh]"></div>
